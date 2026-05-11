@@ -1,12 +1,12 @@
-package com.github.bytepeak.helper;
+package io.github.bytepeak.helper;
 
 import com.aliyun.oss.model.Bucket;
 import com.aliyun.oss.model.BucketInfo;
 import com.aliyun.oss.model.VoidResult;
-import com.github.bytepeak.helper.bucket.AliOSSBucketManager;
-import com.github.bytepeak.helper.download.AliOSSDownloadManager;
-import com.github.bytepeak.helper.presigned.AliOSSPresignedURLManager;
-import com.github.bytepeak.helper.upload.AliOSSUploadManager;
+import io.github.bytepeak.helper.bucket.AliOSSBucketManager;
+import io.github.bytepeak.helper.download.AliOSSDownloadManager;
+import io.github.bytepeak.helper.presigned.AliOSSPresignedURLManager;
+import io.github.bytepeak.helper.upload.AliOSSUploadManager;
 import lombok.Data;
 
 import java.util.List;

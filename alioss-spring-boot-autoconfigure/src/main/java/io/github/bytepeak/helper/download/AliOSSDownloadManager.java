@@ -1,10 +1,10 @@
-package com.github.bytepeak.helper.download;
+package io.github.bytepeak.helper.download;
 
 import com.aliyun.oss.ClientException;
 import com.aliyun.oss.OSS;
 import com.aliyun.oss.OSSException;
 import com.aliyun.oss.model.*;
-import com.github.bytepeak.exception.AliOSSException;
+import io.github.bytepeak.exception.AliOSSException;
 import lombok.Data;
 import lombok.extern.slf4j.Slf4j;
 

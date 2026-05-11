@@ -1,4 +1,4 @@
-package com.github.bytepeak.entity;
+package io.github.bytepeak.entity;
 
 import lombok.Data;
 import org.springframework.boot.context.properties.ConfigurationProperties;

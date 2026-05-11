@@ -1,1 +1,1 @@
-org.springframework.boot.autoconfigure.EnableAutoConfiguration=com.github.bytepeak.config.AliOSSConfiguration
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=io.github.bytepeak.config.AliOSSConfiguration

@@ -1,4 +1,4 @@
-package com.github.bytepeak.helper.utils;
+package io.github.bytepeak.helper.utils;
 
 import java.nio.file.Path;
 import java.nio.file.Paths;

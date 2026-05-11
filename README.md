@@ -28,7 +28,7 @@
 ### 2. 快速使用
 (1) 在启动类上添加包扫描
 ```java
-@ComponentScan(basePackages = {"com.github.bytepeak"})
+@ComponentScan(basePackages = {"io.github.bytepeak"})
 public class OssUtilsApplication {
     // ....
 }

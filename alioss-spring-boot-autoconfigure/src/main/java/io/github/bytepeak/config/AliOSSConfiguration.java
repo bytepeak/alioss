@@ -1,16 +1,16 @@
-package com.github.bytepeak.config;
+package io.github.bytepeak.config;
 
 import com.aliyun.oss.ClientBuilderConfiguration;
 import com.aliyun.oss.OSS;
 import com.aliyun.oss.OSSClientBuilder;
 import com.aliyun.oss.common.auth.CredentialsProviderFactory;
 import com.aliyun.oss.common.comm.SignVersion;
-import com.github.bytepeak.entity.AliOSSProperties;
-import com.github.bytepeak.helper.AliOSSHelper;
-import com.github.bytepeak.helper.bucket.AliOSSBucketManager;
-import com.github.bytepeak.helper.download.AliOSSDownloadManager;
-import com.github.bytepeak.helper.presigned.AliOSSPresignedURLManager;
-import com.github.bytepeak.helper.upload.AliOSSUploadManager;
+import io.github.bytepeak.entity.AliOSSProperties;
+import io.github.bytepeak.helper.AliOSSHelper;
+import io.github.bytepeak.helper.bucket.AliOSSBucketManager;
+import io.github.bytepeak.helper.download.AliOSSDownloadManager;
+import io.github.bytepeak.helper.presigned.AliOSSPresignedURLManager;
+import io.github.bytepeak.helper.upload.AliOSSUploadManager;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Bean;

@@ -1,9 +1,9 @@
-package com.github.bytepeak.helper.presigned;
+package io.github.bytepeak.helper.presigned;
 
 import com.aliyun.oss.OSS;
 import com.aliyun.oss.model.GeneratePresignedUrlRequest;
-import com.github.bytepeak.entity.AliOSSPreSignedUrlType;
-import com.github.bytepeak.exception.AliOSSException;
+import io.github.bytepeak.entity.AliOSSPreSignedUrlType;
+import io.github.bytepeak.exception.AliOSSException;
 import lombok.Data;
 import lombok.NonNull;
 import lombok.extern.slf4j.Slf4j;

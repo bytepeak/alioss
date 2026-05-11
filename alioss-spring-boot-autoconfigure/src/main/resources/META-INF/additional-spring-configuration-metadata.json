@@ -4,51 +4,51 @@
       "name": "aliyun.oss.endpoint",
       "type": "java.lang.String",
       "description": "阿里云OSS访问域名",
-      "sourceType": "com.github.bytepeak.entity.AliOSSProperties"
+      "sourceType": "io.github.bytepeak.entity.AliOSSProperties"
     },
     {
       "name": "aliyun.oss.region",
       "type": "java.lang.String",
       "description": "阿里云OSS区域",
-      "sourceType": "com.github.bytepeak.entity.AliOSSProperties"
+      "sourceType": "io.github.bytepeak.entity.AliOSSProperties"
     },
     {
       "name": "aliyun.oss.access-key-id",
       "type": "java.lang.String",
       "description": "阿里云AccessKey ID",
-      "sourceType": "com.github.bytepeak.entity.AliOSSProperties"
+      "sourceType": "io.github.bytepeak.entity.AliOSSProperties"
     },
     {
       "name": "aliyun.oss.secret-access-key",
       "type": "java.lang.String",
       "description": "阿里云Secret Access Key",
-      "sourceType": "com.github.bytepeak.entity.AliOSSProperties"
+      "sourceType": "io.github.bytepeak.entity.AliOSSProperties"
     },
     {
       "name": "aliyun.oss.security-token",
       "type": "java.lang.String",
       "description": "阿里云安全令牌（临时凭证使用）",
-      "sourceType": "com.github.bytepeak.entity.AliOSSProperties"
+      "sourceType": "io.github.bytepeak.entity.AliOSSProperties"
     },
     {
       "name": "aliyun.oss.default-bucket",
       "type": "java.lang.String",
       "description": "默认Bucket名称",
-      "sourceType": "com.github.bytepeak.entity.AliOSSProperties"
+      "sourceType": "io.github.bytepeak.entity.AliOSSProperties"
     },
     {
       "name": "aliyun.oss.default-expire-seconds",
       "type": "java.lang.Long",
       "description": "默认过期时间（秒）",
       "defaultValue": 3600,
-      "sourceType": "com.github.bytepeak.entity.AliOSSProperties"
+      "sourceType": "io.github.bytepeak.entity.AliOSSProperties"
     },
     {
       "name": "aliyun.oss.auto-create-bucket",
       "type": "java.lang.Boolean",
       "description": "是否自动创建不存在的Bucket",
       "defaultValue": false,
-      "sourceType": "com.github.bytepeak.entity.AliOSSProperties"
+      "sourceType": "io.github.bytepeak.entity.AliOSSProperties"
     }
   ]
 }

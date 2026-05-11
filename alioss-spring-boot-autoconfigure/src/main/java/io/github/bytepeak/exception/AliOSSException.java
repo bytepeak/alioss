@@ -1,4 +1,4 @@
-package com.github.bytepeak.exception;
+package io.github.bytepeak.exception;
 
 import java.io.IOException;
 import java.net.MalformedURLException;

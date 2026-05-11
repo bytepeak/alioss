@@ -1,4 +1,4 @@
-package com.github.bytepeak.entity;
+package io.github.bytepeak.entity;
 
 import com.aliyun.oss.HttpMethod;
 import com.aliyun.oss.model.GeneratePresignedUrlRequest;

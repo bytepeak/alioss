@@ -1,4 +1,4 @@
-package com.github.bytepeak.helper.bucket;
+package io.github.bytepeak.helper.bucket;
 
 import com.aliyun.oss.ClientException;
 import com.aliyun.oss.OSS;
@@ -7,7 +7,7 @@ import com.aliyun.oss.model.Bucket;
 import com.aliyun.oss.model.BucketInfo;
 import com.aliyun.oss.model.CreateBucketRequest;
 import com.aliyun.oss.model.VoidResult;
-import com.github.bytepeak.exception.AliOSSException;
+import io.github.bytepeak.exception.AliOSSException;
 import lombok.Data;
 
 import java.util.List;
